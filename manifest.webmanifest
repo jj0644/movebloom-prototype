@@ -1,0 +1,12 @@
+{
+  "name": "MoveBloom",
+  "short_name": "MoveBloom",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6fbf7",
+  "theme_color": "#2f6f4e",
+  "description": "AI-assisted mobility for older adults",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
